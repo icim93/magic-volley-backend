@@ -15,7 +15,7 @@
   {
     "match_number": 187,
     "round": 2,
-    "match_date": "2026-11-08T11:00:00",
+    "match_date": "2027-01-06T17:30:00",
     "home_team_name": "ACADEMY VOLLEY GIOIA",
     "away_team_name": "MAGIC VOLLEY ADELFIA A.S.D.",
     "is_home": false,
@@ -24,20 +24,28 @@
   {
     "match_number": 192,
     "round": 3,
-    "match_date": "2026-11-14T18:00:00",
+    "match_date": "2026-11-15T17:30:00",
     "home_team_name": "MAGIC VOLLEY ADELFIA A.S.D.",
     "away_team_name": "TRIVIANUM ASD",
     "is_home": true,
-    "location": "Palazzetto dello Sport - ADELFIA - (BA)"
+    "location": "Palazzetto dello Sport - ADELFIA - (BA)",
+    "status": "played",
+    "home_sets": 0,
+    "away_sets": 3,
+    "set_scores": "22-25, 17-25, 17-25"
   },
   {
     "match_number": 198,
     "round": 4,
-    "match_date": "2026-11-22T19:30:00",
-    "home_team_name": "NEW VOLLEY MACK & SCHUHLE",
-    "away_team_name": "MAGIC VOLLEY ADELFIA A.S.D.",
-    "is_home": false,
-    "location": "Palestra \"N. Vitarella\" - CASSANO DELLE MURGE - (BA)"
+    "match_date": "2026-11-22T18:00:00",
+    "home_team_name": "MAGIC VOLLEY ADELFIA A.S.D.",
+    "away_team_name": "NEW VOLLEY MACK & SCHUHLE",
+    "is_home": true,
+    "location": "Palazzetto dello Sport - ADELFIA - (BA)",
+    "status": "played",
+    "home_sets": 0,
+    "away_sets": 3,
+    "set_scores": "15-25, 18-25, 17-25"
   },
   {
     "match_number": 203,
@@ -46,12 +54,16 @@
     "home_team_name": "MAGIC VOLLEY ADELFIA A.S.D.",
     "away_team_name": "KLIMAITALIA CASTELLANA GROTTE",
     "is_home": true,
-    "location": "Palazzetto dello Sport - ADELFIA - (BA)"
+    "location": "Palazzetto dello Sport - ADELFIA - (BA)",
+    "status": "played",
+    "home_sets": 1,
+    "away_sets": 3,
+    "set_scores": "16-25, 11-25, 25-20, 14-25"
   },
   {
     "match_number": 209,
     "round": 6,
-    "match_date": "2026-12-06T09:30:00",
+    "match_date": "2027-03-08T17:00:00",
     "home_team_name": "GRUPPO VITALE ALTAMURA",
     "away_team_name": "MAGIC VOLLEY ADELFIA A.S.D.",
     "is_home": false,
